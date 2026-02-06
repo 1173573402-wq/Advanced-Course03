@@ -1,2 +1,1 @@
-# Advanced-Course03
-第三课数学公式
+圆的面积公式 $S = \pi r^2$。
